@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Final Project Level 1</title>
+        <meta charset="UTF-8">
+        <style>
+            .QuizBox{
+    text-align: center;
+    padding:20px;
+    margin:30px;
+    border-radius:10px;
+    background-color:lightskyblue;
+    font-size:20px;
+    display: none;
+}
+            header{
+    background-image: url(https://cdn.pixabay.com/video/2025/03/02/262058_tiny.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+    height:400px;
+    padding-top:30px;
+}
+table{
+    width:100%;
+    text-align:center;
+    font-size:20px;
+    }
+    a{
+        font-weight:bold;
+        text-decoration:none;
+    }
+    h1{
+        text-align:center;
+        color:white;
+        padding:100px;
+        opacity:0.19;
+    }
+    body{
+        margin:0;
+        animation:Ishaan 6s infinite;
+    }
+    @keyframes Ishaan{
+            0%{
+                background-color:lightskyblue;
+            }
+             25%{
+                background-color:lightgoldenrodyellow;
+            }
+             50%{
+                background-color:lightgreen;
+            }
+             75%{
+                background-color:lightseagreen;
+            }
+             100%{
+                background-color:royalblue;
+            }
+    }
+    h2{
+        text-align:center;
+        margin-top:20px;
+        animation:IshaanTheGreat 2s infinite alternate;
+    }
+    @keyframes IshaanTheGreat{
+        from{
+            font-size:20px;
+            color:white;
+        }
+        to{
+            font-size:25px;
+            color:navy;
+        }
+    }
+    #welcome{
+        text-align:center;
+        color:white;
+        font-size:22px;
+        font-weight:bold;
+        margin-top:25px;
+    }
+    .quizSection{
+    display:flex;
+    justify-content: space-around;
+    gap:25px;
+    padding:30px;
+    flex-wrap:wrap;
+    background-color:lightgoldenrodyellow;
+}
+.card{
+    width:32%;
+    text-align:Center;
+    font-size:18px;
+    background:transparent;
+}
+.card p{
+    text-align:justify;
+    padding:10px;
+}
+.card img{
+    width:90%;
+    height:auto;
+    border-radius:10px;
+}
+
+            /* Add this CSS to Style */
+            </style>
+        </head>
+        <!-- HTML Starts -->
+
+        <body onload="register()">
+            <header id="header">
+                <table>
+                    <tr>
+                       <th><a href="#">Home</a></th> 
+                       <th><a href="#">Math</a></th> 
+                       <th><a href="#">Science</a></th> 
+                       <th><a href="#">Social Studies</a></th> 
+                          </tr>
+                </table>
+                <h1>CODEYOUNG</h1>
+            </header>
+                <h2>Your name is registered below</h2>
+                <p id="welcome"></p>
+                
+               <!-- Second Part Starts From Here -->
+                    <div class="quizSection">
+                        <div class="card">
+                            <img src="https://i2.wp.com/www.pixelstalk.net/wp-content/uploads/2016/05/Mathematics-Wallpaper.jpg" alt="Math">
+                            <p>Math is a study of numbers graphs methods of solutions to help solve things / problems around us it a relative of science Science and Math are common subjects. Math is a unique subject.</p>
+                            <button onclick="showMathQuiz()">Start Math Quiz</button>
+                        </div>
+                            <div class="card">
+                            <img src="https://static.vecteezy.com/system/resources/previews/022/006/620/large_2x/science-background-illustration-scientific-design-flasks-glass-and-chemistry-physics-elements-generative-ai-photo.jpeg" alt="Science">
+                            <p>Science is the study of things around there are many kinds of science studies ome people studing living things biology animals plants and humans. Some study technology and the future many diffrent things are science. Science is all over us.</p>
+                            <button onclick="showScienceQuiz()">Start Science Quiz</button>
+                        </div>
+                            <div class="card">
+                            <img src="https://tse2.mm.bing.net/th/id/OIP.cH06rVAeHVZmQz1yq4nU2wHaEC?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Social Studies">
+                            <p>Social Studies is a subject where you study about the world and it era which is geography and history those are two main parts about Social Studies. </p>
+                <button onclick="showSocialStudiesQuiz()">Start Social Studies Quiz</button>
+                          </div>
+                           </div>
+
+            <!-- Third part will start from here -->
+                        
+                        <div id="MathQuiz" class="QuizBox">
+                            <h3>Math Quiz</h3>
+                            <p>1. Which ancient group first got the idea of math?</p>
+    <button onclick="correctAnswer()">The Phoenicians</button>
+        <button onclick="wrongAnswer()">The Indians</button>
+        <button onclick="wrongAnswer()">The Chinese</button>
+        <button>The Persians</button>
+
+                              <p>2. What the value of PI commonly used in calcultions?</p>
+                            <button>3.10</button>
+                            <button>3.13</button>
+                            <button>3.17</button>
+               <button onclick="correctAnswer()">3.14</button>
+
+                              <p>3. A car travels 300km in 5 hours. What is its average speed km/h?</p>
+             <button onclick="correctAnswer()">60km/h</button>
+                            <button onclick="wrongAnswer()">50km/h</button>
+                            <button onclick="wrongAnswer()">70km/h</button>
+                            <button onclick="wrongAnswer()">65km/h</button>
+
+                              <p>4. What are the next three number in the sequence 12, 9, 6,3...?</p>
+                            <button onclick="wrongAnswer()">0, -2, -6</button>
+     <button onclick="correctAnswer()">0 -3, -6</button>
+                            <button onclick="wrongAnswer()">3, 0, -3</button>
+                            <button onclick="wrongAnswer()">None of the above</button>
+
+                       <p>5. Solve for x: 3x - 7 = 11?</p>
+              <button onclick="correctAnswer()">x = 6</button>
+                            <button onclick="wrongAnswer()">x = 5</button>
+                            <button onclick="wrongAnswer()">x = 3</button>
+                            <button onclick="wrongAnswer()">x = 18</button>
+
+                         <p>6. Which country invented zero?</p>
+             <button onclick="correctAnswer()">India</button>
+                            <button onclick="wrongAnswer()">Iran/Persia</button>
+                            <button onclick="wrongAnswer()">Phoenicia/SE Europe/Middle East and Central Asia/ North and East Africa</button>
+                            <button onclick="wrongAnswer()">Germany</button>
+
+                         <p>7. Which shape has 10 sides?</p>
+                            <button onclick="wrongAnswer()">Hexagon</button>
+                            <button onclick="wrongAnswer()">Nonagon</button>
+        <button onclick="correctAnswer()">Decagon</button>
+                            <button onclick="wrongAnswer()">Square</button>
+
+                       <p>8. Which shape has 9 sides?</p>
+                            <button onclick="correctAnswer()">Nonagon</button>
+                            <button onclick="wrongAnswer()">Decagon</button>
+                            <button onclick="wrongAnswer()">Octogon</button>
+                            <button onclick="wrongAnswer()">Septagon</button>
+
+                              <p>9. What is the formula of getting a 3D cube ?</p>
+                            <button onclick="correctAnswer()">L x W x H</button>
+                            <button onclick="wrongAnswer()">L x W<sup>2</sup> </button>
+                            <button onclick="wrongAnswer()">L x H</button>
+                    <button onclick="wrongAnswer()">L x W x H<sup>2</sup></button>
+
+                              <p>10. Which country brought the idea of math to the USA?</p>
+                            <button onclick="correctAnswer()">UK</button>
+                            <button onclick="wrongAnswer()">India</button>
+                            <button onclick="wrongAnswer()">Germany</button>
+                            <button onclick="wrongAnswer()">Hungary</button>
+                                 </div>
+
+                                 <!-- Science Quiz -->
+                         <div id="ScienceQuiz" class="QuizBox">
+                            <h3>Science Quiz</h3>
+                       <p>1. What is water stand for ?</p>
+                            <button onclick="correctAnswer()">H<sub>2</sub>O</button>
+                   <button onclick="wrongAnswer()">O<sub>2</sub>H<sub>2</sub></button>
+                    <button onclick="wrongAnswer()">H<sub>2</sub>O<sub>2</sub></button>
+                            <button onclick="wrongAnswer()">Au</button>
+
+                            <p>2. What is gold stand for ?</p>
+                            <button onclick="correctAnswer()">Au</button>
+                               <button onclick="wrongAnswer()">Hg</button>
+                                <button onclick="wrongAnswer()">He</button>
+                            <button onclick="wrongAnswer()">H</button>
+
+                          <p>3. What is mercury stand for ?</p>
+                            <button onclick="wrongAnswer()">Au</button>
+                               <button onclick="correctAnswer()">Hg</button>
+                                <button onclick="wrongAnswer()">He</button>
+                            <button onclick="wrongAnswer()">H</button>
+
+                        <p>4. What is helium stand for ?</p>
+                            <button onclick="wrongAnswer()">Au</button>
+                               <button onclick="wrongAnswer()">Hg</button>
+                                <button onclick="correctAnswer()">He</button>
+                            <button onclick="wrongAnswer()">H</button>
+
+                              <p>5. What is silver stand for ?</p>
+                            <button onclick="wrongAnswer()">Cu</button>
+                               <button onclick="wrongAnswer()">Hg</button>
+                                <button onclick="correctAnswer()">Ag</button>
+                            <button onclick="wrongAnswer()">O</button>
+                                </div>
+
+                                <!-- Social Studies  -->
+                <div id="SocialStudiesQuiz" class="QuizBox">
+                            <h3>Social Studies Quiz</h3>
+                  <p>1. What is the Capital of Nigeria ?</p>
+                            <button onclick="wrongAnswer()">Lagos</button>
+                             <button onclick="wrongAnswer()">Niger</button>
+                                <button onclick="correctAnswer()">Abuja</button>
+                            <button onclick="wrongAnswer()">Sao Paulo</button>
+
+                    <p>2. What is the Capital of Germany ?</p>
+                            <button onclick="wrongAnswer()">Munich</button>
+                             <button onclick="wrongAnswer()">Hamburg</button>
+                                <button onclick="correctAnswer()">Berlin</button>
+                            <button onclick="wrongAnswer()">Washington D.C</button>
+
+                     <p>3. What is the Capital of Nepal ?</p>
+                            <button onclick="wrongAnswer()">Delhi</button>
+                             <button onclick="wrongAnswer()">Mount Everest</button>
+                                <button onclick="wrongAnswer()">Bangkok</button>
+                            <button onclick="correctAnswer()">Kathmandu</button>
+
+  <p>4. What is the Capital of United States of America ?</p>
+                            <button onclick="wrongAnswer()">New York City</button>
+                             <button onclick="wrongAnswer()">San Fransisco</button>
+                                <button onclick="wrongAnswer()">Los Angeles</button>
+                            <button onclick="correctAnswer()">Washington D.C</button>
+
+              <p>5. What is the TALLEST MOUNTAIN BY SEA LEVEL TO TOP PEAK ?</p>
+                 <button>Mount Kilimanjaro - Tasmania</button>
+                 <button onclick="correctAnswer()">Mauna Kea - USA</button>
+                <button onclick="wrongAnswer()">Mount Everest - Nepal/China</button>
+                <button onclick="wrongAnswer()">Kanchenjunga - India</button>
+
+                <p>6. What is the Capital of Sri Lanka ?</p>
+                            <button onclick="correctAnswer()">Colombo</button>
+                             <button onclick="wrongAnswer()">Delhi</button>
+                                <button onclick="wrongAnswer()">Kathmandu</button>
+                            <button onclick="wrongAnswer()">Moscow</button>
+
+                            <p>7. What is the Hottest Country on Earth ?</p>
+                            <button onclick="wrongAnswer()">Ethiopia</button>
+                             <button onclick="wrongAnswer()">Niger</button>
+                            <button onclick="correctAnswer()">USA</button>
+                            <button onclick="wrongAnswer()">Brazil</button>
+
+          <p>8. What country has the most time zones ?</p>
+                            <button onclick="wrongAnswer()">China</button>
+                             <button onclick="wrongAnswer()">USA</button>
+                                <button onclick="wrongAnswer()">Russia</button>
+                            <button onclick="correctAnswer()">France</button>
+
+                            <p>9. Which country produces the most oil  ?</p>
+                            <button onclick="correctAnswer()">Saudi Arabia</button>
+                             <button onclick="wrongAnswer()">U.A.E</button>
+                                <button onclick="wrongAnswer()">USA</button>
+                            <button onclick="wrongAnswer()">Mexico</button>
+
+                            <p>10. Which country has the longest coastline  ?</p>
+                            <button onclick="wrongAnswer()">USA</button>
+                             <button onclick="correctAnswer()">Canada</button>
+                                <button onclick="wrongAnswer()">Russia</button>
+                            <button onclick="wrongAnswer()">Mexico</button>
+
+                            <p>11. Which country is the second biggest?</p>
+                            <button onclick="wrongAnswer()">USA</button>
+                             <button onclick="wrongAnswer()">China</button>
+                                <button onclick="correctAnswer()">Canada</button>
+                            <button onclick="wrongAnswer()">Russia</button>
+                            
+                            <p>12. Is Russia Bigger than Europe ?</p>
+                        <button onclick="correctAnswer()">True 1.7 times bigger</button>
+                        <button onclick="wrongAnswer()">False 1.1 times bigger</button>
+
+                             <p>13. How many capitals does South Africa have ?</p>
+                            <button onclick="correctAnswer()">3</button>
+                             <button onclick="wrongAnswer()">1</button>
+                                <button onclick="wrongAnswer()">2</button>
+                            <button onclick="wrongAnswer()">None</button>
+
+                            <p>14. Which country is named after the Equator ?</p>
+                            <button onclick="correctAnswer()">Ecuador</button>
+                             <button onclick="wrongAnswer()">Colombia</button>
+                                <button onclick="wrongAnswer()">San Marino</button>
+                            <button onclick="wrongAnswer()">The Vatican</button>
+
+                            <p>15. What is the capital of Palau ?</p>
+                            <button onclick="wrongAnswer()">Macarondipper</button>
+                             <button onclick="wrongAnswer()">Foobalstounke</button>
+                          <button onclick="correctAnswer()">Ngerulmud</button>
+                            <button onclick="wrongAnswer()">Aftivacan</button>
+
+                 <p>16. What is the Capital of Lithuania ?</p>
+                            <button onclick="wrongAnswer()">Makaschpere</button>
+                             <button onclick="wrongAnswer()">Pierre</button>
+                                <button onclick="wrongAnswer()">Tome</button>
+                            <button onclick="correctAnswer()">Vilnius</button>
+
+                 <p>17. What is the Capital of Honduras  ?</p>
+                            <button onclick="correctAnswer()">Tegucigalpa</button>
+                        <button onclick="wrongAnswer()">El Plamo de Areris</button>
+                                <button onclick="wrongAnswer()">Santa Clarita</button>
+                            <button onclick="wrongAnswer()">Santa Maria</button>
+
+                            <p>18. What is the Capital of Nauru ?</p>
+                            <button onclick="correctAnswer()">Yaren</button>
+      <button onclick="wrongAnswer()">Makalecitigipitiyayutrecicifretedchiche</button>
+                                <button>Frayen</button>
+                            <button>Sarwan</button>
+
+                            <p>19. What is the Capital of Thailand ?</p>
+             <button onclick="correctAnswer()">Bangkok / Krung Thep Mahanakhon Amon Rattanakosin Mahinthara Yuthaya Mahadilok Phop Noppharat Ratchathani Burirom Udomratchaniwet Mahasathan Amon Piman Awatan Sathit Sakkathattiya Witsanukam Prasit</button>
+                             <button onclick="wrongAnswer()">Kok</button>
+                                <button onclick="wrongAnswer()">Rin Thai Kok</button>
+                            <button onclick="wrongAnswer()">Muy Takedo</button>
+
+                            <p>20. What is the Capital of Niger ?</p>
+                            <button onclick="wrongAnswer()">Lagos</button>
+                             <button onclick="wrongAnswer()">Niger</button>
+                                <button onclick="wrongAnswer()">Aberjijo</button>
+                            <button onclick="correctAnswer()">Niamey</button>
+
+                            <p>21. What does the Prime Meridian Cross Oficially ?</p>
+                            <button onclick="wrongAnswer()">Lagos</button>
+                             <button onclick="wrongAnswer()">Niger</button>
+                                <button onclick="correctAnswer()">Greenwich</button>
+                            <button onclick="wrongAnswer()">San Jose</button>
+
+                            <p>22. What country last sees the new year ?</p>
+                            <button onclick="wrongAnswer()">Samoa</button>
+               <button onclick="correctAnswer()">American Samoa</button>
+                                <button onclick="wrongAnswer()">Tonga</button>
+                            <button onclick="wrongAnswer()">Kiribati</button>
+
+                            <p>23. Which country is in all 4 hemispheres ?</p>
+                            <button onclick="wrongAnswer()">Nauru</button>
+                             <button onclick="wrongAnswer()">Palau</button>
+                     <button onclick="correctAnswer()">Kiribati</button>
+                            <button onclick="wrongAnswer()">Samoa</button>
+
+                            <p>24. What country first sees the new year ?</p>
+                            <button onclick="correctAnswer()">Samoa</button>
+                             <button onclick="wrongAnswer()">Kiribati</button>
+                                <button onclick="wrongAnswer()">American Samoa</button>
+                            <button onclick="wrongAnswer()">Greenland</button>
+
+                              <p>25. What country has the most islands 17,000 ?</p>
+                      <button onclick="correctAnswer()">Indonesia</button>
+                             <button onclick="wrongAnswer()">Japan</button>
+                                <button onclick="wrongAnswer()">Phillipenes</button>
+                            <button onclick="wrongAnswer()">Canada</button>
+
+             <p>26. What country is the biggest island ?</p>
+                            <button onclick="wrongAnswer()">Samoa</button>
+                       <button onclick="correctAnswer()">Greenland</button>
+                                <button onclick="wrongAnswer()">Indonesia</button>
+                            <button onclick="wrongAnswer()">San Marino</button>
+                               
+              <p>27. What country is the smallest in the world. The country is 0.19 sq miles ?</p>
+
+                            <button onclick="correctAnswer()">The Vatican</button>
+                   <button onclick="wrongAnswer()">Seychelles</button>
+                                <button onclick="wrongAnswer()">Maldives</button>
+                            <button onclick="wrongAnswer()">San Marino</button>
+                                
+                              <p>28. What country is the most populated?</p>
+                            <button onclick="wrongAnswer()">Russia</button>
+                     <button onclick="wrongAnswer()">USA</button>
+                                <button onclick="correctAnswer()">India</button>
+                            <button onclick="wrongAnswer()">China</button>
+                                </div>     
+
+                        <!-- Javascript Starts -->
+                    <script>
+                        function register(){
+          let name = prompt("Register your name for the quiz");
+
+                     if(name === null || name.trim() === ""){
+                                    name = "Guest";
+                                }
+
+                    document.getElementById("welcome").innerHTML = "Hello " + name + ", Welcome to TechLearner. Your name is now registered";
+
+                    document.getElementById("header").style.backgroundImage = "url(https://img.freepik.com/premium-photo/hand-robot-holding-earth_1148129-21098.jpg)";
+                        }
+
+                    function correctAnswer(){
+                   alert("YOUR ANSWER IS CORRECT!!!");
+                             }
+                    function wrongAnswer(){
+                   alert("Boo Hoo your answer is wrong!!!");
+                    }
+
+                    function showMathQuiz(){
+                document.getElementById("MathQuiz").style.display = "none";
+                document.getElementById("ScienceQuiz").style.display = "none";
+                document.getElementById("SocialStudiesQuiz").style.display = "none";
+
+                document.getElementById("MathQuiz").style.display = "block";
+                    }
+
+                          function showScienceQuiz(){
+                document.getElementById("MathQuiz").style.display = "none";
+                document.getElementById("ScienceQuiz").style.display = "none";
+                document.getElementById("SocialStudiesQuiz").style.display = "none";
+
+                document.getElementById("ScienceQuiz").style.display = "block";
+                    }
+
+                          function showSocialStudiesQuiz(){
+                document.getElementById("MathQuiz").style.display = "none";
+                document.getElementById("ScienceQuiz").style.display = "none";
+                document.getElementById("SocialStudiesQuiz").style.display = "none";
+
+                document.getElementById("SocialStudiesQuiz").style.display = "block";
+                    }
+                        </script>
+
+        </body>
+    </html>
